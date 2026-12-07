@@ -193,7 +193,7 @@ function drawHeader() {
   fill("#eee9e7");
   textSize(28);
   if (hacked == true) text("unauthorized log in...", 75, 68);
-  else text("REFLECTION OS // online", 75, 68);
+  else text("PATCHED HUMAN // online", 75, 68);
   fill("#ff3333");
   textSize(25);
   text("!!", 910, 70);
