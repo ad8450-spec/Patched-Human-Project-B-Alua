@@ -119,8 +119,8 @@ async function setup() {
   cam = createCapture(VIDEO);
   cam.size(480, 300);
   cam.hide(); // dont need the actual camera to be displayed
-  bgMusic = await loadSound("assets/background.mp3");
-  alarmSound = await loadSound("assets/alarm.mp3");
+  bgMusic = await loadSound("background.mp3");
+  alarmSound = await loadSound("alarm.mp3");
 
   // caller photo code but i didnt hyave time to choose upload and format them </3
   ready = true;
