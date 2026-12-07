@@ -164,7 +164,7 @@ function drawRegistration() {
   noStroke();
   fill("#00ef75");
   textSize(30);
-  text("REFLECTION OS / 2077", 220, 180);
+  text("PATCHED HUMAN / 2077", 220, 180);
   textSize(15);
   text("type your name / press - to delete", 220, 235);
   noFill();
