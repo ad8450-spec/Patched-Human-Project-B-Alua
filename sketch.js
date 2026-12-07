@@ -496,7 +496,8 @@ function keyPressed() {
     }
   }
 }
-function mousePressed() {
+async function mousePressed() {
+  await userStartAudio();
   if (ready == true && ending == 0) {
     if (registered == false) {
       if (
@@ -529,7 +530,6 @@ function mousePressed() {
         gender != ""
       ) {
         registered = true;
-        userStartAudio();
         bgMusic.loop();
         bgMusic.play();
       }
